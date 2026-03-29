@@ -1,0 +1,11 @@
+.tmp/
+.venv/
+dist/
+build/
+artifacts/
+site/_site/
+*.log
+known_hosts
+id_ed25519
+id_ed25519.pub
+

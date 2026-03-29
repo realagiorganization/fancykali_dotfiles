@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Fancy Kali Dotfiles</title>
+    <style>
+      :root {
+        --bg: #0f1720;
+        --panel: #16212d;
+        --ink: #e7f0f7;
+        --accent: #7dd3fc;
+        --accent2: #facc15;
+      }
+      body {
+        margin: 0;
+        font-family: "IBM Plex Sans", "Fira Sans", sans-serif;
+        background:
+          radial-gradient(circle at top right, rgba(125, 211, 252, 0.18), transparent 30%),
+          radial-gradient(circle at bottom left, rgba(250, 204, 21, 0.12), transparent 25%),
+          var(--bg);
+        color: var(--ink);
+      }
+      main {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 48px 20px 64px;
+      }
+      .card {
+        background: rgba(22, 33, 45, 0.9);
+        border: 1px solid rgba(125, 211, 252, 0.18);
+        border-radius: 18px;
+        padding: 24px;
+        margin: 18px 0;
+        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+      }
+      h1, h2 { margin-top: 0; }
+      code, pre {
+        font-family: "IBM Plex Mono", "JetBrains Mono", monospace;
+      }
+      pre {
+        overflow: auto;
+        padding: 14px;
+        border-radius: 12px;
+        background: #0b1118;
+      }
+      a { color: var(--accent); }
+      .tag {
+        display: inline-block;
+        margin-right: 8px;
+        margin-bottom: 8px;
+        padding: 6px 10px;
+        border-radius: 999px;
+        background: rgba(125, 211, 252, 0.12);
+        color: var(--accent);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section class="card">
+        <h1>Fancy Kali Dotfiles</h1>
+        <p>Lightweight modern Bash setup with a reproducible Docker test harness, SSH access, and tmux session attach flow.</p>
+        <div>
+          <span class="tag">bash</span>
+          <span class="tag">tmux</span>
+          <span class="tag">starship</span>
+          <span class="tag">zoxide</span>
+          <span class="tag">fzf</span>
+          <span class="tag">ble.sh</span>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Build and Run</h2>
+        <pre><code>make build
+make run
+make ssh-tmux</code></pre>
+      </section>
+
+      <section class="card">
+        <h2>What the test container verifies</h2>
+        <ul>
+          <li>OpenSSH key login on port <code>2222</code></li>
+          <li><code>tmux new -A -s main</code> attach path</li>
+          <li>Bash prompt and shell tooling install</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Repository Description</h2>
+        <p>This repository exists to keep the fancy Kali shell setup and its test/build scripts isolated from the larger workstation repo, while staying publishable and browsable through GitHub Pages.</p>
+        <p><a href="https://github.com/realagiorganization/fancykali_dotfiles">GitHub repository</a></p>
+      </section>
+    </main>
+  </body>
+</html>
